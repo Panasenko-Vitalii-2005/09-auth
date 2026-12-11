@@ -1,0 +1,29 @@
+.main {
+  padding-inline: 16px;
+}
+
+.fields {
+  display: grid;
+  gap: 16px;
+}
+
+.input {
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+.submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.session {
+  display: grid;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+
+.checkLink {
+  justify-self: start;
+  color: #0d6efd;
+}
